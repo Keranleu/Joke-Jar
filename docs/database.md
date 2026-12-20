@@ -16,4 +16,3 @@ revoke all on public.saved_jokes from public, anon, authenticated;
 grant select, insert on public.saved_jokes to service_role;
 ```
 
-The primary key includes the provider name and joke number. For example, `official:7` and `jokeapi:7` identify different jokes. Saving the same ID twice violates the primary key constraint. Supabase sets `saved_at` so the server can sort the collection by save time.
