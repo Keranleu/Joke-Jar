@@ -33,6 +33,6 @@ The collection routes return 503 for missing settings and 500 for database error
 
 Run `npm test` to check the server and browser JavaScript syntax. With the server running, get a new joke and save it. Open **Saved jokes** and refresh. Confirm the joke appears once and its category count increased by one.
 
-### Known limitations and roadmap
+### Known limitations
 
 Refresh to see other visitors saves. The list and chart currently cover one Supabase response. As the collection grows, I can imagine this breaking. You cannot delete saved jokes. Jokes saved are not unique and you can see the jokes other people saved (including mine).
