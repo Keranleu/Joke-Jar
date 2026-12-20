@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saved jokes | Joke Jar</title>
+  <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.6.3/dist/chart.umd.min.js"
+          integrity="sha384-15+MaZPOQzB6LgzespevqKOM2SRE6r5627BhWsFOtm0OQQS0adbw35Gsmt3mxPVE" crossorigin="anonymous"></script>
+  <script defer src="/app.js"></script>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Main">
+      <a class="brand" href="/">Joke Jar</a>
+      <a href="/">Home</a>
+      <a href="/saved.html" aria-current="page">Saved jokes</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Saved jokes</h1>
+    <div class="collection">
+      <div>
+        <p id="message" role="status">Loading jokes…</p>
+        <ul id="jokes"></ul>
+      </div>
+      <section id="summary" hidden>
+        <h2>Jokes by category</h2>
+        <div class="plot">
+          <canvas id="chart" role="img" aria-label="Saved joke counts"></canvas>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
