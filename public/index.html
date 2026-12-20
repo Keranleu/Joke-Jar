@@ -1,47 +1,73 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Home | Joke Jar</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.css"
-        integrity="sha384-GSJP6bR4yv1SbLGhL+ntxb4LDi6RC5j8eM8OAh5lwPYdvj9cflIWJiFZdAFr2gyP" crossorigin="anonymous">
-  <script defer src="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.js"
-          integrity="sha384-HV48j9xMNfX80v1dhiML90VeD4a38xrehnBK+dNSSe8P4fija/zP36u52q7TpB6O" crossorigin="anonymous"></script>
-  <script defer src="/app.js"></script>
-  <link rel="stylesheet" href="/styles.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Home | Joke Jar</title>
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.css"
+        integrity="sha384-GSJP6bR4yv1SbLGhL+ntxb4LDi6RC5j8eM8OAh5lwPYdvj9cflIWJiFZdAFr2gyP"
+        crossorigin="anonymous"
+    >
+
+    <script
+        defer
+        src="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.js"
+        integrity="sha384-HV48j9xMNfX80v1dhiML90VeD4a38xrehnBK+dNSSe8P4fija/zP36u52q7TpB6O"
+        crossorigin="anonymous">
+    </script>
+    <link rel="stylesheet" href="/styles.css">
+    <script defer src="/app.js"></script>
 </head>
 <body>
-  <header>
-    <nav aria-label="Main">
-      <a class="brand" href="/">Joke Jar</a>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/saved.html">Saved jokes</a>
-      <a href="/about.html">About</a>
-    </nav>
-  </header>
-  <main>
-    <section class="generator">
-      <div aria-live="polite" aria-atomic="true">
-        <p id="category"></p>
-        <h1 id="setup">Find a joke for your next meeting.</h1>
-        <p id="punchline">Everyone can read the jokes you save.</p>
-      </div>
-      <div class="actions">
-        <button id="get">Get a joke</button>
-        <button id="save" disabled>Save joke</button>
-      </div>
-      <p id="feedback" role="status"></p>
-    </section>
+    <header>
+        <nav aria-label="Main">
+            <a class="brand" href="/">Joke Jar</a>
+            <a href="/" aria-current="page">Home</a>
+            <a href="/saved.html">Saved jokes</a>
+            <a href="/about.html">About</a>
+        </nav>
+    </header>
 
-    <section>
-      <div class="heading">
-        <h2>Recently saved</h2>
-        <a href="/saved.html">View all</a>
-      </div>
-      <p id="message" role="status">Loading jokes…</p>
-      <ul id="jokes"></ul>
-    </section>
-  </main>
+    <main>
+
+        <section class="generator">
+
+            <div aria-live="polite" aria-atomic="true">
+                <p id="category"></p>
+
+                <h1 id="setup">Find a joke for your next meeting.</h1>
+
+                <p id="punchline">Everyone can read the jokes you save.</p>
+            </div>
+
+            <div class="actions">
+                <button id="get">Get a joke</button>
+                <button id="save" disabled>Save joke</button>
+            </div>
+
+            <p id="feedback" role="status"></p>
+
+        </section>
+
+        <section>
+
+            <div class="heading">
+                <h2>Recently saved</h2>
+                <a href="/saved.html">View all</a>
+            </div>
+
+            <p id="message" role="status">Loading jokes…</p>
+
+            <ul id="jokes"></ul>
+
+        </section>
+
+    </main>
+
 </body>
 </html>
