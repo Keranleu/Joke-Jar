@@ -17,7 +17,7 @@ Joke Jar helps students find icebreakers for meetings. Get a random joke on **Ho
 
 ### Design
 
-The app adapts Anmol Dash's [Week 13 starter](https://github.com/anmoldash98/inst377-week13-sampleapp-fa26/tree/0664cf2747bb722648109509bff168d6ef70b8cf). Express handles all data requests so the database key stays on the server. A single shared table lets club members use the collection without accounts. The pages in `public/` use Fetch, Toastify for save confirmations and Chart.js for category totals. Both libraries load from jsDelivr.
+The app adapts Professor Dash [Week 13 starter](https://github.com/anmoldash98/inst377-week13-sampleapp-fa26/tree/0664cf2747bb722648109509bff168d6ef70b8cf). Express handles all data requests so the database key stays on the server. A single shared table lets club members use the collection without accounts. The pages in `public/` use Fetch, Toastify for save confirmations and Chart.js for category totals. Both libraries load from jsDelivr.
 
 ### Server API
 
@@ -35,4 +35,4 @@ Run `npm test` to check the server and browser JavaScript syntax. With the serve
 
 ### Known limitations and roadmap
 
-Refresh to see other visitors' saves. The list and chart currently cover one Supabase response. As the collection grows, add pagination and calculate totals in the database so the row limit cannot truncate counts.
+Refresh to see other visitors saves. The list and chart currently cover one Supabase response. As the collection grows, I can imagine this breaking. You cannot delete saved jokes. Jokes saved are not unique and you can see the jokes other people saved (including mine).
