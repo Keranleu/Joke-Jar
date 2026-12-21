@@ -2,7 +2,7 @@
 
 ## Use of AI
 
-AI was used throughout this project to generate draft code,
+AI was used throughout this project to generate example code,
 debug errors, review project requirements, and help select
 appropriate JavaScript libraries. It also assisted with terminal
 commands, GitHub troubleshooting, and deployment configuration.
