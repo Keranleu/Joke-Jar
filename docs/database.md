@@ -1,5 +1,7 @@
 # Shared collection
 
+This is the code I am running in the supabase 
+
 Run this SQL in the Supabase SQL Editor for a new database. The Express server reads and inserts rows using its secret key. The browser accesses the table through the [server API](../README.md#server-api).
 
 ```sql
